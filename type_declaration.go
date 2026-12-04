@@ -10,4 +10,10 @@ func main() {
 	var hasilKtp NoKtp = NoKtp(ktpLuiz)
 	fmt.Println(ktpEko)
 	fmt.Println(NoKtp(hasilKtp))
+
+	var j = 1
+	j++ // ini sama seprti j + 1
+	j++
+	j-- // ini sama seprti j - 1
+	fmt.Println("Nilai J = ", j)
 }

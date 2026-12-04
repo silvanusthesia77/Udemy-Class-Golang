@@ -17,5 +17,3 @@ func main() {
 	fmt.Println(r)
 	fmt.Println(rString)
 }
-
-// type declaration 15
