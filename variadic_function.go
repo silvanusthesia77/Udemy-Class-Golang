@@ -34,5 +34,3 @@ func SLice(number []int) int {
 	}
 	return total
 }
-
-// Function As value 32
