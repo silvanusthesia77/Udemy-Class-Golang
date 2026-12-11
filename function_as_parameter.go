@@ -35,5 +35,3 @@ func main() {
 
 	GetFlter("Jihan", Validasi)
 }
-
-// 34 Anonimus Function
