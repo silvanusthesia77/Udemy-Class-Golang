@@ -14,3 +14,5 @@ func main() {
 	junior.Married()
 	fmt.Println(junior)
 }
+
+// 50 Package dan Import
